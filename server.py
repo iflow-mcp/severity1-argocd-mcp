@@ -48,3 +48,7 @@ mcp.tool()(applications.sync_application)
 # Start server when run directly
 if __name__ == "__main__":
     mcp.run()
+
+def main():
+    """Main entry point for command line usage"""
+    mcp.run()
